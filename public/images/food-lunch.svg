@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#f0fdf4"/>
+  <rect x="48" y="38" width="1104" height="72" rx="14" fill="#15803d"/>
+  <text x="600" y="83" text-anchor="middle" font-family="Inter,Segoe UI,sans-serif" font-size="26" font-weight="800" fill="#ffffff">HOSTEL LUNCH THALI · RAJMA, MATKI RASSA, DAL TADKA &amp; PAV BHAJI</text>
+  <!-- Steel Thali -->
+  <rect x="230" y="145" width="740" height="410" rx="44" fill="#e2e8f0" stroke="#64748b" stroke-width="6"/>
+  <rect x="255" y="170" width="690" height="360" rx="32" fill="#f8fafc" stroke="#94a3b8" stroke-width="3"/>
+  <!-- Bowls -->
+  <circle cx="370" cy="260" r="64" fill="#cbd5e1"/><circle cx="370" cy="260" r="52" fill="#b91c1c"/>
+  <text x="370" y="266" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" font-weight="800" fill="#ffffff">Rajma / Matki</text>
+  <circle cx="535" cy="260" r="64" fill="#cbd5e1"/><circle cx="535" cy="260" r="52" fill="#eab308"/>
+  <text x="535" y="266" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" font-weight="800" fill="#422006">Dal Tadka</text>
+  <circle cx="700" cy="260" r="64" fill="#cbd5e1"/><circle cx="700" cy="260" r="52" fill="#16a34a"/>
+  <text x="700" y="266" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" font-weight="800" fill="#ffffff">Dry Sabzi</text>
+  <circle cx="850" cy="260" r="56" fill="#cbd5e1"/><circle cx="850" cy="260" r="44" fill="#f59e0b"/>
+  <text x="850" y="265" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" font-weight="800" fill="#ffffff">Gulab Jamun</text>
+  <!-- Chapatis & Rice -->
+  <circle cx="420" cy="425" r="78" fill="#fef3c7" stroke="#d97706" stroke-width="4"/>
+  <text x="420" y="431" text-anchor="middle" font-family="Inter,sans-serif" font-size="18" font-weight="800" fill="#78350f">Hot Chapati</text>
+  <ellipse cx="670" cy="425" rx="108" ry="68" fill="#ffffff" stroke="#cbd5e1" stroke-width="4"/>
+  <text x="670" y="431" text-anchor="middle" font-family="Inter,sans-serif" font-size="18" font-weight="800" fill="#334155">Jeera / Steamed Rice</text>
+  <circle cx="850" cy="425" r="52" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+  <text x="850" y="430" text-anchor="middle" font-family="Inter,sans-serif" font-size="14" font-weight="800" fill="#166534">Salad &amp; Papad</text>
+  <rect x="130" y="582" width="940" height="54" rx="14" fill="#142d4c"/>
+  <text x="600" y="616" text-anchor="middle" font-family="Inter,Segoe UI,sans-serif" font-size="18" font-weight="700" fill="#ffffff">Sweets: Mon Gulab Jamun · Thu Banana · Sat Sevai Kheer · Sun Special Pav Bhaji &amp; Tawa Pulao</text>
+</svg>

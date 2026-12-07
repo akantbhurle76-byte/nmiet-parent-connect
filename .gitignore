@@ -1,0 +1,18 @@
+# Node / Vite build
+node_modules/
+dist/
+.vite/
+
+# Intermediates & temporary files
+.tmp/
+
+# Secrets & credentials
+.env
+credentials.json
+token.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/

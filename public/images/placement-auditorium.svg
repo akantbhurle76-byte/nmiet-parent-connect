@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#142d4c"/>
+  <!-- Acoustic stage wall -->
+  <rect x="90" y="55" width="1020" height="320" rx="14" fill="#0f172a" stroke="#334155" stroke-width="3"/>
+  <!-- Big projection screen -->
+  <rect x="210" y="85" width="780" height="240" rx="10" fill="#ffffff"/>
+  <text x="600" y="142" text-anchor="middle" font-family="Inter,Segoe UI,sans-serif" font-size="24" font-weight="800" fill="#142d4c">PCET &amp; NMIET CENTRALIZED PLACEMENT CELL</text>
+  <text x="600" y="188" text-anchor="middle" font-family="Inter,Segoe UI,sans-serif" font-size="34" font-weight="800" fill="#d94f21">Highest Up to ₹32 LPA · Avg ₹4.5 – ₹5.75 LPA</text>
+  <text x="600" y="238" text-anchor="middle" font-family="Inter,Segoe UI,sans-serif" font-size="18" font-weight="600" fill="#334155">Amazon · ZF India · TCS · Infosys · Capgemini · Accenture · Cognizant · KSB Pumps</text>
+  <text x="600" y="282" text-anchor="middle" font-family="Inter,Segoe UI,sans-serif" font-size="15" font-weight="700" fill="#0f766e">Joint Placement Drives with PCCOE under Dr. Shitalkumar Rawandale</text>
+  <!-- Tiered Auditorium Seating -->
+  <g fill="#7c2d12" stroke="#fb923c" stroke-width="1.5">
+    <rect x="130" y="420" width="940" height="44" rx="10"/>
+    <rect x="100" y="485" width="1000" height="48" rx="10"/>
+    <rect x="70" y="555" width="1060" height="54" rx="10"/>
+  </g>
+  <text x="600" y="448" text-anchor="middle" font-family="Inter,Segoe UI,sans-serif" font-size="15" font-weight="700" fill="#ffedd5">AV AUDITORIUM &amp; PRE-PLACEMENT BRIEFING HALL</text>
+</svg>
