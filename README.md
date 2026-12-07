@@ -1,5 +1,6 @@
 # NMIET Talegaon — ParentConnect Admission Guidance & Honest Student Review Portal
 
+**Live Demo:** [https://nmiet-parent-connect.vercel.app](https://nmiet-parent-connect.vercel.app)  
 **Vertical:** Campus Environment (`Campus & Industries | Build Smarter Ecosystems`)
 
 An interactive **Reddit-inspired, trilingual (English / हिन्दी / मराठी) college guidance platform** built for parents and incoming First-Year (FE) students exploring **PCET's Nutan Maharashtra Institute of Engineering & Technology (NMIET), Talegaon Dabhade, Pune (DTE Code: 6310)**.
@@ -16,29 +17,33 @@ During Maharashtra's MHT-CET / JEE Main CAP admission rounds, parents face scatt
 
 ## 2. Solution & Key Features
 
-**NMIET ParentConnect** organizes admission guidance into **6 Reddit-style interactive Artifacts** (`r/NMIET_*`) paired with an **Interactive Revolving Artifact Orbit** hero stage and per-artifact threaded student/parent reviews:
+**NMIET ParentConnect** organizes admission guidance into **9 Reddit-style interactive Artifacts** (`r/NMIET_*`) paired with an **Interactive Revolving Artifact Orbit** hero stage and per-artifact threaded student/parent reviews:
 
-1. **Hostel Management & Mess Schedule (`r/NMIET_HostelAndMess`)**
+1. **On-Campus Hostel Management (`r/NMIET_HostelAndMess`)**
    - **9 Official `nmiet.edu.in` Photos**: NMVPM Hostel Main Gate, Boys Hostel Building, Girls Hostel Building, Triple-Sharing Room Interiors, Hosteller's Mess Entrance, Girls Hostel Attached Washroom, RO Drinking Water Cooler, and Hostel Corridor.
    - **Official Annual Fee Table**: Old Building (`₹59,000`) / New Building (`₹71,000`) + Mandatory Mess (`₹55,000`) = `₹1,14,000`–`₹1,26,000/yr`.
-   - **Interactive Nutan College Weekly Mess Menu**: Day-by-day tabs (`Mon`–`Sun`) + Full Week view covering Breakfast, Lunch, Evening Snacks, and Dinner (including veg & non-veg options).
-2. **Fee Structure & MahaDBT Scholarships (`r/NMIET_FeesAndEBC`)**
+2. **Nutan College Hostel Mess Menu (`r/NMIET_HostelMessMenu`)**
+   - Dedicated interactive **Weekly Mess Schedule** with Day-by-Day tabs (`Mon`–`Sun`) + Full Week grid covering Breakfast, Lunch, Evening Snacks, and Dinner (veg & non-veg options) plus meal photography.
+3. **Fee Structure & MahaDBT Scholarships (`r/NMIET_FeesAndEBC`)**
    - FRA-approved category-wise First Year B.Tech fee table (`OPEN`, `OBC/EBC/EWS`, `OBC Girls`, `TFWS/VJNT`, `SC/ST`, `OMS`).
    - **Interactive Annual Fee & Hostel Estimator** calculating total first-year outlay dynamically.
-3. **Training & Placement Cell (`r/NMIET_Placements`)**
+4. **Training & Placement Cell (`r/NMIET_Placements`)**
    - Centralized PCET T&P highlights (up to `₹32 LPA` peak, `₹4.5–₹5.75 LPA` average, recruiters like Amazon, ZF India, TCS, Infosys, Capgemini, KSB Pumps) + visual branch package comparison chart + official placement drive photos.
-4. **Academics, Intake & MHT-CET Branch Predictor (`r/NMIET_Academics`)**
-   - Autonomous status from AY 2025–26, NAAC `B++` accreditation, SPPU affiliation, DTE choice codes, sanctioned intake (`Comp 240`, `AI&DS 120`, `IT 120`, `CSE-AI 60`, `E&TC 120`, `Mech 120`, `BCA/MCA/MBA 120 each`).
-   - **Interactive MHT-CET Percentile → NMIET Branch Eligibility Predictor** (enter percentile + category to preview High Chance / Borderline / Stretch branches).
-5. **Campus Infrastructure, Bus Policy & Directions (`r/NMIET_CampusLife`)**
-   - Embedded **Campus Map & Directions Card** for *"Samarth Vidya Sankul, Vishnupuri, Talegaon Dabhade"* with Talegaon Railway Station (~2.5 km) & NH-48 highway notes, Google Maps link, no-loss no-profit Pune bus policy, and official Transport Committee contacts (`Prof. Shekhar Rahane`, `Mrs. Mrunal Karkanis`).
-6. **CAP Admissions & Parent Helpdesk (`r/NMIET_AdmissionHelpdesk`)**
+5. **Academics, Autonomous Curriculum & Sanctioned Intake (`r/NMIET_Academics`)**
+   - Autonomous status from AY 2025–26, NAAC `B++` accreditation, SPPU affiliation, DTE choice codes, sanctioned intake (`Comp 240`, `AI&DS 120`, `IT 120`, `CSE-AI 60`, `E&TC 120`, `Mech 120`, `BCA/MCA/MBA 120` each).
+6. **MHT-CET & JEE Main Branch Predictor (`r/NMIET_CETandJEE_Cutoff`)**
+   - Dual-mode **MHT-CET Percentile & JEE Main Rank → NMIET Branch Eligibility Predictor** using official CAP closing ranks and category filters (`High Chance` / `Borderline` / `Stretch`).
+7. **Campus Infrastructure & Transport Policy (`r/NMIET_CampusLife`)**
+   - Central Library, Auditorium, Sports Courts, Wi-Fi campus facilities, no-loss no-profit Pune bus policy, and official Transport Committee contacts (`Prof. Shekhar Rahane`, `Mrs. Mrunal Karkanis`).
+8. **Campus Map, Institute Bus Desk & PMPML Routes (`r/NMIET_BusAndMap`)**
+   - Embedded **Campus Map & Directions Card** for *"Samarth Vidya Sankul, Vishnupuri, Talegaon Dabhade"* with Talegaon Railway Station (~2.5 km) local train guide, PMPML routes (`343`, `305`, `228`), Google Maps deep-link, and bus-bay overview.
+9. **CAP Admissions & Parent Helpdesk (`r/NMIET_AdmissionHelpdesk`)**
    - **Interactive 10-item CAP Document Readiness Checklist** (`localStorage` persisted, zero scroll-jump) + verified admission & warden helplines.
-7. **Reddit-Style Honest Review & Q&A System + Motion UI + Trilingual Support**
-   - Upvote / downvote artifacts, reviews, and nested replies; collapsible comment threads; inline `Reply`; role filters (`Verified Student`, `Parent`, `Alumni`); search & sorting.
-   - **Revolving Orbital Motion Graphics**: Interactive 6-node Artifact Orbit hero with Pause/Play toggle + revolving conic-gradient perimeter glow on artifact cards.
-   - **Website Language Converter (`EN | हिन्दी | मराठी`)** across UI, hero, official tables, calculators, mess schedule, CET predictor, and CAP checklist.
-   - **Daylight / Reddit Dark Theme** & **Feed / Grid View** toggles.
+10. **Reddit-Style Honest Review & Q&A System + Motion UI + Trilingual Support**
+    - Upvote / downvote artifacts, reviews, and nested replies; collapsible comment threads; inline `Reply`; role filters (`Verified Student`, `Parent`, `Alumni`); search & sorting.
+    - **Revolving Orbital Motion Graphics**: Interactive 9-node Artifact Orbit hero with Pause/Play toggle + revolving conic-gradient perimeter glow on artifact cards.
+    - **Website Language Converter (`EN | हिन्दी | मराठी`)** across UI, hero, official tables, calculators, mess schedule, CET/JEE predictor, CAP checklist, and localized student reviews.
+    - **Daylight / Reddit Dark Theme** & **Feed / Grid View** toggles.
 
 ---
 
